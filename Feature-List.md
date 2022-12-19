@@ -24,5 +24,5 @@
 # Bonus Feature Playlists
 * Can add songs to a playlist that can be shared
 
-#Bonus Feature Likes
+# Bonus Feature Likes
 * Can like a song that you really enjoy or want to promote.
