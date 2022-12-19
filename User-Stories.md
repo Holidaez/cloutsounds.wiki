@@ -12,7 +12,7 @@
 
 ## Edit a Song:
 * As a signed in User I want to be able to edit information about my song(s)
- * When I go to my song's page I should have the ability to edit the title/genre of my Song.
+ * When I go to my song's page I should have the ability to edit the title/genre of my song.
 
 ## Delete a Song:
 * As a signed in User I want to be able to Delete my uploaded song
