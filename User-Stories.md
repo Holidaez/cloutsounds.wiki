@@ -1,4 +1,5 @@
 # Song Crud
+* Ability to create update read and delete songs
 
 ## Create/Upload A Song:
 * As a signed in User I want to upload a song
@@ -18,6 +19,8 @@
  * When I am on my song's page there should be a button that allows me to delete my song.
 
 # Comments Crud
+Ability to create read update and delete comments 
+
 ## Creating a Comment
 * As a signed in User I should be able to comment on other User's songs
  * Whenever I view another User's songs I should be able to leave a comment about it on the song's page
