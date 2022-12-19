@@ -13,7 +13,7 @@
 * As a signed in User I want to be able to edit information about my song(s)
  * When I go to my song's page I should have the ability to edit the description of my song/title/tags.
 
-## 
+## Delete a Song:
 * As a signed in User I want to be able to Delete my uploaded song
  * When I am on my song's page there should be a button that allows me to delete my song.
 
