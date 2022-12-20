@@ -17,13 +17,24 @@
 * Logged in Users can update and delete comments they created
 
 # Playlists
-* Logged in Users can add songs to a playlist that can be shared
+* Logged in Users can add songs to their playlist
+* Logged in Users can remove a song from their playlist
+* Logged in Users can change the title of their playlist
+* Logged in Users can delete their playlist
 
 # Likes
-* Can like a song that you really enjoy or want to promote.
+* Logged in Users can add a like to a song.
+* Logged in Users can remove a like on a song
+* Logged in Users can view the likes on a song
 
 # Bonus Feature User Page
-* Can view your songs, playlists, Albums, and playlists on your page
+* Can view songs/playlists/albums you created
+* Can edit the names of any songs/playlists/albums you created
+* Can delete any songs/playlists/albums you created
+* Can edit your profile image
+* Can upload your profile image
+* Can Delete/setdefault of your profile image
 
 # Bonus Feature AWS 
-* Songs will be playable using AWS 
+* Songs can be uploaded to AWS for storage
+* Songs can be removed from AWS storage
